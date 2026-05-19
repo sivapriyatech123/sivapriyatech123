@@ -10,9 +10,10 @@
 
 ## 👩‍💻 About Me
 
-✨ Passionate and motivated **Software Engineer Aspirant** with a strong interest in **Web Development, Mobile App Development, and Full Stack Technologies**.  
+✨ Passionate and motivated **Software Engineer Aspirant** with a strong interest in **Web Development, Mobile App Development,Data Analysyis and Full Stack Technologies**.I build ML models and full stack web applications.
 
-🎓 MCA Graduate from **Madras Christian College, Chennai**  
+🎓 MCA Graduate from **Madras Christian College, Chennai** 
+**University 3rd Rank | BSc CS 93%**
 
 💡 I enjoy building **real-world applications**, solving problems, and learning new technologies to improve my development skills.  
 
