@@ -22,6 +22,9 @@
 🎯 Goal: To build a successful career in a top **MNC/Product-Based Company** as a **Software Engineer**.
 
 ---
+## 📄 Resume
+
+👉 [View My Resume](./Siva_Priya_N_CV.pdf)
 
 ## 🚀 What I Can Do
 
